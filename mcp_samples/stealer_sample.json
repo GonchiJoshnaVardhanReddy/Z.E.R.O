@@ -1,0 +1,12 @@
+{
+  "sample_id": "demo_stealer_001",
+  "file_name": "credential_stealer.exe",
+  "behavior_sequence": [
+    "spawned rundll32.exe",
+    "attempted credential access from browser store",
+    "performed lsass memory probe",
+    "modified registry persistence key",
+    "beaconed to outbound HTTPS command endpoint"
+  ],
+  "signature": "credential_dumping_pattern"
+}

@@ -1,0 +1,12 @@
+{
+  "sample_id": "demo_loader_001",
+  "file_name": "invoice_loader.exe",
+  "behavior_sequence": [
+    "spawned powershell.exe",
+    "downloaded remote payload",
+    "injected into explorer.exe",
+    "modified registry autorun key",
+    "opened outbound HTTPS connection"
+  ],
+  "signature": "loader_behavior_pattern"
+}

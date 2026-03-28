@@ -1,0 +1,12 @@
+{
+  "sample_id": "demo_ransom_001",
+  "file_name": "archive_unlocker.exe",
+  "behavior_sequence": [
+    "spawned cmd.exe",
+    "enumerated local documents",
+    "encrypted files with staged key",
+    "deleted shadow copies",
+    "opened outbound HTTPS key exchange"
+  ],
+  "signature": "ransomware_encryption_pattern"
+}

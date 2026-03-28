@@ -1,0 +1,12 @@
+{
+  "sample_id": "demo_benign_001",
+  "file_name": "benign_installer.exe",
+  "behavior_sequence": [
+    "spawned installer helper process",
+    "wrote files to Program Files",
+    "registered uninstall key",
+    "started application service",
+    "connected to update endpoint"
+  ],
+  "signature": "benign_installer_pattern"
+}
