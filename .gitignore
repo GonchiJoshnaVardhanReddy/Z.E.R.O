@@ -1,0 +1,8 @@
+top_suspicious_logs.csv
+*.csv
+datasets/
+models/
+vector_db/
+node_modules/
+.env
+.next/
